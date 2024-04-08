@@ -1,4 +1,6 @@
-To style components in react-science components or in stories use one of the following strategies:
+Avoid using the `style` prop and use `emotion` instead.
+
+To style components with `emotion` in react-science components or in stories use one of the following strategies:
 
 1. Styled components (**preferred**)
 
