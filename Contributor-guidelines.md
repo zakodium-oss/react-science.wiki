@@ -7,7 +7,7 @@ To style components with `emotion` in react-science components or in stories use
 1. Styled components (**preferred**)
 
 ```jsx
-import { styled } from 'emotion';
+import { styled } from '@emotion/styled';
 
 const DialogTitle = styled.h3`
   font-weight: bold;
