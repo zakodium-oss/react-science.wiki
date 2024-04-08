@@ -29,7 +29,8 @@ function MyDialog() {
 Use to avoid naming things or to style react components:
 
 ```jsx
-import { css } from 'emotion';
+/** @jsxImportSource @emotion/react */
+import { css } from '@emotion/react';
 
 function MyButton() {
   return (
